@@ -87,7 +87,36 @@ const voiceLanguage=()=>document.documentElement.lang==='en'?'en':'es';
 const refreshVoice=mountVoice($('assistant'),voiceLanguage,()=>$('answer').textContent);
 languageButton.onclick=()=>{document.documentElement.lang=voiceLanguage()==='es'?'en':'es-CO';languageButton.textContent=voiceLanguage()==='en'?'Español':'English';$('answer').textContent='';refreshVoice();translate()};translate();
 
-</script></body><script>const cutPhotos=["/media/e0585eae3d789eb1e2cfbccd.jpg", "/media/6e6398d0cbb922bfa637eeee.jpg", "/media/30f2287b65abc76316f7c0df.jpg", "/media/c942e1d08e64f3e3d3f7ced6.jpg"];</script><style>
+</script></body><script>const cutPhotos=["/media/e0585eae3d789eb1e2cfbccd.jpg", "/media/6e6398d0cbb922bfa637eeee.jpg", "/media/30f2287b65abc76316f7c0df.jpg", "/media/c942e1d08e64f3e3d3f7ced6.jpg", "/media/2c8a6a42e2b63cae3da687c1.jpg", "/media/1ccf29c03dc43d052218cacb.jpg", "/media/c414f5a003b43be37cb9260e.jpg", "/media/53dc4b878f7d0c05c4dbae09.jpg", "/media/ebef5c936ea37d462894f4a7.jpg", "/media/84a2bee1f7fb8b406bf07e30.jpg", "/media/947b09e2e46c4daeffd73325.jpg", "/media/335c05fc20c3563813e9e3c9.jpg", "/media/32a38698ba09f6b0aeac8a25.jpg", "/media/1eb2013e6f998c8253770d9c.jpg", "/media/4a1c899414fd8ade20154bec.jpg", "/media/00d0b851a8cc8dbe2500ec16.jpg", "/media/508b4c977c09c3c1541bb8a3.jpg", "/media/a51c11b075955a016a34f17a.jpg", "/media/baeb3572af2fb3ca65a4448e.jpg", "/media/7dcf45d25787fe18f042d9b4.jpg", "/media/b30aff2db5329e98e65a2353.jpg", "/media/10e987b3e42bb10c583e871b.jpg", "/media/4ae0c6abd82341c7c012700c.jpg", "/media/dbb4c66c06c7d6288d253a38.jpg", "/media/b289e472e7b4821a125392bd.jpg", "/media/2d57a868009e081fa721f120.jpg", "/media/bf2896ddd85fefa94b1d0b58.jpg", "/media/f688484f6c5044fe92d42fb3.jpg", "/media/36c0e1a63bb9a16d066aa832.jpg", "/media/a699a8d4f49ba8d69dab6aba.jpg", "/media/6b4575f606fbb7d0b5680fe2.jpg"];const extraCuts=[
+["Trenzas rectas con degradado bajo","Straight-back cornrows","Líneas paralelas y laterales bajos.","Parallel rows with a low fade."],
+["Dos trenzas con degradado medio","Twin braids with mid fade","Dos trenzas gruesas sobre un lateral limpio.","Two wide braids above a clean mid fade."],
+["Trenzas en zigzag","Zigzag cornrows","Diseño angular y degradado alto.","Angular rows and a high fade."],
+["Trenzas de lado","Side-swept braids","Filas diagonales con sienes perfiladas.","Diagonal rows with tapered temples."],
+["Trenzas espina de pez","Fishbone braids","Filas finas que se encuentran sobre la nuca.","Fine rows converge above a low drop fade."],
+["Moño trenzado","Braided topknot","Trenzas recogidas con laterales al ras.","Gathered braids above a shaved undercut."],
+["Trenzas sueltas cortas","Short box braids","Puntas libres con degradado en las sienes.","Free ends and faded temples."],
+["Trenzas curvas con degradado","Curved cornrows","Filas curvas y arco sobre la oreja.","Curved rows with a burst fade."],
+["Cuatro trenzas con nuca pulida","Four-row cornrows","Cuatro filas anchas y nuca en transición.","Four wide rows and a tapered nape."],
+["Crop francés texturizado","Textured French crop","Flequillo corto con textura arriba.","Short fringe and texture on top."],
+["Alto con crespos","Coily high top","Altura natural y laterales definidos.","Coily height with crisp sides."],
+["Pompadour plateado","Silver pompadour","Volumen frontal peinado hacia atrás.","A lifted front swept back."],
+["Rapado uniforme","Buzz cut","Largo corto y parejo.","An even close crop."],
+["Rizos con degradado medio","Curly mid fade","Rizos sueltos sobre una transición media.","Loose curls above a mid fade."],
+["Largo peinado hacia atrás","Scissor-cut slick back","Caída larga con acabado a tijera.","Longer layers swept back."],
+["Corte plano geométrico","Flat top","Silueta alta con superficie plana.","A tall, squared silhouette."],
+["Mullet rizado","Curly mullet","Laterales cortos y rizos en la nuca.","Short sides with curls at the nape."],
+["Clásico universitario","Ivy League","Raya limpia y laterales cortos.","A neat part with close sides."],
+["Pixie canoso","Silver pixie","Capas cortas con movimiento arriba.","Short layers with movement on top."],
+["Undercut con flequillo largo","Long-fringe undercut","Flequillo lateral sobre un costado corto.","A long side fringe over clipped sides."],
+["Rizos definidos con taper","Finger coils with taper","Espirales marcadas con sienes bajas.","Defined coils with tapered temples."],
+["Afro corto en transición","Tapered afro crop","Textura compacta y contorno gradual.","Compact texture and a gradual taper."],
+["Bob ondulado","Wavy bob","Ondas libres a la altura del mentón.","Loose waves at chin length."],
+["César con flequillo recto","Caesar cut","Frente corta y contorno recto.","Short length with a straight fringe."],
+["Cresta suave con degradado","Faded faux hawk","Volumen central y laterales bajos.","A central ridge above faded sides."],
+["Onda lateral con sidecut","Sculpted sidecut","Onda larga sobre un lateral rebajado.","A swept wave above one short side."],
+["Crew cut canoso","Silver crew cut","Parte superior corta con laterales graduados.","A short top with graduated sides."]
+]
+;</script><style>
 body{--accent:#c3a7ff;background:#0b0a0e;color:#faf8ff}main,header,footer{width:min(94%,1350px)}header{border-color:#36303e}header strong{font:800 26px/1 Arial,sans-serif;letter-spacing:-.07em}.shop-mark{background:#e9ddff}button,.btn{background:#7141cf;color:white;border-radius:9px}nav a{text-decoration:none}.welcome-layout{display:grid;grid-template-columns:1.1fr 1fr;gap:0;background:#17141c;border:1px solid #44364f;border-radius:20px;overflow:hidden;margin:24px 0}.welcome-layout .hero{border:0;min-height:460px;background-image:linear-gradient(0deg,#100d17f2,#100d1726),var(--photo);align-content:end;padding:clamp(24px,4vw,66px)}.hero h1{font:800 clamp(54px,7vw,104px)/.94 Arial,sans-serif;letter-spacing:-.08em}.welcome-layout #panel{border:0;border-radius:0;background:#1b1722;padding:clamp(20px,3vw,48px)}h2,.concierge h2{font:700 clamp(26px,3vw,39px)/1.06 Arial,sans-serif;letter-spacing:-.05em}#flow form{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}#flow label{min-width:0}select,input,.concierge input{background:#29232f;border-color:#564862;border-radius:7px}#book{grid-column:1/-1;width:100%;margin-top:8px}.panels{grid-template-columns:1fr 1fr;align-items:start}.panel,.concierge{border:1px solid #423749;border-radius:16px;background:linear-gradient(115deg,#19151ef7,#201827e8),var(--photo) center/cover}.card{min-height:175px;border-color:#4d4058;border-radius:12px}.concierge small{color:#ceafff}.concierge button{background:#2a2330;border-color:#675775}.concierge [data-job=listen],.concierge [data-job=send]{background:#7040c1;color:white}.bar{background:#332c3c}.bar i{background:#a875ff}#catalogo{padding:14px 0}#panel,#catalogo{scroll-margin-top:15px}
 @media(max-width:780px){.welcome-layout,.panels{display:grid;grid-template-columns:1fr}.welcome-layout .hero{height:auto;min-height:240px;padding:24px}.welcome-layout .hero h1{font-size:56px}.welcome-layout .hero p{margin:0 0 12px}.card{min-height:150px}.welcome-layout #panel{padding:22px}#flow form{gap:2px 8px}#flow select{width:100%}}
 </style>
@@ -97,13 +126,14 @@ lowerDesk.prepend(document.querySelector('.concierge'));
 bookingDesk.append(document.querySelector('#panel'));
 </script>
 <style>
-.looks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px}.looks button{background:#19151e;color:white;border:1px solid #45374f;width:100%;overflow:hidden;text-align:left;padding:0 0 15px}.looks img{display:block;width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:10px}.looks span,.looks b{display:block;padding:0 14px}.looks span{font-weight:400;color:#d7ccdf}.looks [aria-pressed=true]{outline:2px solid #c7a9ff}.cal{grid-column:1/-1}.days{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}.days button,.days span{text-align:center;width:100%;padding:6px 0}.days button,.month button{background:#312938}.days [aria-pressed=true]{background:#833de2}.month{display:flex;align-items:center;justify-content:space-between}.handoff{display:flex;align-items:center;justify-content:center;gap:9px;grid-column:1/-1;background:#206242;color:white;border-radius:9px;padding:14px;text-decoration:none;font-weight:bold}.handoff[aria-disabled=true]{opacity:.55}.welcome-layout .hero h1{max-width:12ch}.lookbook p{color:#d7ccdf}@media(max-width:700px){.looks{grid-template-columns:1fr 1fr}.welcome-layout .hero h1{font-size:44px}}
+.cal{background:linear-gradient(115deg,#100b18dc,#160e20b5),var(--calendar-photo) center/cover;border:1px solid #665274;border-radius:12px;padding:12px}.month b,.days span{color:white;text-shadow:0 1px 3px black}.lookbook select{margin-bottom:18px}.looks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px}.looks button{background:#19151e;color:white;border:1px solid #45374f;width:100%;overflow:hidden;text-align:left;padding:0 0 15px}.looks img{display:block;width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:10px}.looks span,.looks b{display:block;padding:0 14px}.looks span{font-weight:400;color:#d7ccdf}.looks [aria-pressed=true]{outline:2px solid #c7a9ff}.cal{grid-column:1/-1}.days{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}.days button,.days span{text-align:center;width:100%;padding:6px 0}.days button,.month button{background:#312938}.days [aria-pressed=true]{background:#833de2}.month{display:flex;align-items:center;justify-content:space-between}.handoff{display:flex;align-items:center;justify-content:center;gap:9px;grid-column:1/-1;background:#206242;color:white;border-radius:9px;padding:14px;text-decoration:none;font-weight:bold}.handoff[aria-disabled=true]{opacity:.55}.welcome-layout .hero h1{max-width:12ch}.lookbook p{color:#d7ccdf}@media(max-width:700px){.looks{grid-template-columns:1fr 1fr}.welcome-layout .hero h1{font-size:44px}}
 </style>
 <script>
 (()=>{
 const phone='573233191966',es=()=>document.documentElement.lang!=='en',local=(a,b)=>es()?a:b;
 const cuts=[['Clásico a tijera','Classic scissor cut','Raya lateral y contorno suave.','Side part with a soft neckline.'],['Degradado bajo','Low taper fade','Transición baja en sienes y nuca.','Low blend at the temples and nape.'],['Afro redondeado','Rounded afro','Volumen natural y silueta definida.','Natural volume with a defined shape.'],['Degradado en arco','Burst fade','Arco alrededor de la oreja y largo atrás.','A curved fade with length at the back.']];
-const lookbook=document.createElement('section');lookbook.className='lookbook';lookbook.id='estilos';lookbook.innerHTML='<h2></h2><p></p><div class="looks"></div>';
+cuts.push(...extraCuts);
+const lookbook=document.createElement('section');lookbook.className='lookbook';lookbook.id='estilos';lookbook.innerHTML='<h2></h2><p></p><select aria-label="Colección / Collection" id="lookGroup"></select><div class="looks"></div>';
 document.querySelector('#catalogo').before(lookbook);
 let look=-1,chosen='',cursor=new Date(today+'T12:00:00');cursor.setDate(1);
 const form=$('flow').querySelector('form');form.onsubmit=e=>e.preventDefault();
@@ -112,6 +142,10 @@ const cal=document.createElement('div');cal.className='cal';cal.innerHTML='<div 
 form.insertBefore(cal,$('time').parentElement);const [prev,next]=cal.querySelectorAll('button');
 prev.onclick=()=>{cursor.setMonth(cursor.getMonth()-1);calendar()};next.onclick=()=>{cursor.setMonth(cursor.getMonth()+1);calendar()};
 const hand=document.createElement('a');hand.className='handoff';hand.target='_blank';hand.rel='noopener';$('book').replaceWith(hand);
+const pickLabel=document.createElement('label');pickLabel.style.gridColumn='1/-1';
+const pick=document.createElement('select'),pickTitle=document.createElement('span');pickLabel.append(pickTitle,pick);cal.before(pickLabel);pick.onchange=()=>{look=Number(pick.value);refresh()};
+cal.style.setProperty('--calendar-photo','url('+photos[3]+')');
+let group=0;const filter=lookbook.querySelector('select');filter.onchange=()=>{group=filter.selectedIndex;refresh()};
 const hint=document.createElement('p');hand.after(hint);hint.style.gridColumn='1/-1';
 function link(){
  const t=$('time').value,service=items[Number($('service').value)][0],barber=$('barber').value;
@@ -129,7 +163,9 @@ function refresh(){
  visitor.textContent=local('¿Primera vez en la ciudad? Al pedir tu cita, cuéntale a Latino qué quieres conocer. Te puede orientar con recomendaciones locales para tu visita.','First time in Cali? Tell Latino what you would like to see when requesting your appointment. He can share local recommendations.');
  showcase.textContent=local('Ver cuidado natural para llevar →','Shop natural grooming products →');
  lookbook.querySelector('h2').textContent=local('Encuentra tu corte','Find your cut');lookbook.querySelector('p').textContent=local('Referencias ilustrativas inspiradas en la barbería colombiana. Elige una para enviársela a Latino.','Illustrative looks inspired by Colombian barbering. Choose one to send to Latino.');
- const grid=lookbook.querySelector('.looks');grid.replaceChildren();cuts.forEach((c,i)=>{let b=document.createElement('button');b.setAttribute('aria-pressed',String(i===look));b.innerHTML='<img loading="lazy" alt="" src="'+cutPhotos[i]+'"><b></b><span></span>';b.querySelector('b').textContent=c[es()?0:1];b.querySelector('span').textContent=c[es()?2:3];b.onclick=()=>{look=i;refresh();$('panel').scrollIntoView()};grid.append(b)});
+ pickTitle.textContent=local('Estilo de referencia','Reference style');pick.replaceChildren(new Option(local('Elegir con mi barbero','Choose with my barber'),'-1'),...cuts.map((c,i)=>new Option(c[es()?0:1],String(i))));pick.value=String(look);
+ filter.replaceChildren(...[local('Todos los estilos','All styles'),local('Trenzas y degradados','Braids and fades'),local('Clásicos y texturas','Classics and textures')].map(x=>new Option(x)));filter.selectedIndex=group;
+ const grid=lookbook.querySelector('.looks');grid.replaceChildren();cuts.forEach((c,i)=>{const braided=i>=4&&i<13;if((group===1&&!braided)||(group===2&&braided))return;let b=document.createElement('button');b.setAttribute('aria-pressed',String(i===look));b.innerHTML='<img loading="lazy" alt="" src="'+cutPhotos[i]+'"><b></b><span></span>';b.querySelector('b').textContent=c[es()?0:1];b.querySelector('span').textContent=c[es()?2:3];b.onclick=()=>{look=i;refresh();$('panel').scrollIntoView()};grid.append(b)});
  document.querySelector('.hero .btn').href='#estilos';document.querySelector('.hero .btn').textContent=local('Explorar cortes ↓','Explore haircuts ↓');
  calendar();times()}
 $('time').onchange=link;$('service').onchange=times;$('barber').onchange=link;document.querySelectorAll('#cards button').forEach((b,i)=>b.onclick=()=>{$('service').value=i;times();$('panel').scrollIntoView()});
