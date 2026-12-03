@@ -79,4 +79,13 @@ const voiceLanguage=()=>document.documentElement.lang==='en'?'en':'es';
 const refreshVoice=mountVoice($('assistant'),voiceLanguage,()=>$('answer').textContent);
 languageButton.onclick=()=>{document.documentElement.lang=voiceLanguage()==='es'?'en':'es-CO';languageButton.textContent=voiceLanguage()==='en'?'Español':'English';$('answer').textContent='';refreshVoice();translate()};translate();
 
-</script></body></html>
+</script></body><style>
+body{--accent:#c3a7ff;background:#0b0a0e;color:#faf8ff}main,header,footer{width:min(94%,1350px)}header{border-color:#36303e}header strong{font:800 26px/1 Arial,sans-serif;letter-spacing:-.07em}.shop-mark{background:#e9ddff}button,.btn{background:#7141cf;color:white;border-radius:9px}nav a{text-decoration:none}.welcome-layout{display:grid;grid-template-columns:1.1fr 1fr;gap:0;background:#17141c;border:1px solid #44364f;border-radius:20px;overflow:hidden;margin:24px 0}.welcome-layout .hero{border:0;min-height:460px;background-image:linear-gradient(0deg,#100d17f2,#100d1726),var(--photo);align-content:end;padding:clamp(24px,4vw,66px)}.hero h1{font:800 clamp(54px,7vw,104px)/.94 Arial,sans-serif;letter-spacing:-.08em}.welcome-layout #panel{border:0;border-radius:0;background:#1b1722;padding:clamp(20px,3vw,48px)}h2,.concierge h2{font:700 clamp(26px,3vw,39px)/1.06 Arial,sans-serif;letter-spacing:-.05em}#flow form{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}#flow label{min-width:0}select,input,.concierge input{background:#29232f;border-color:#564862;border-radius:7px}#book{grid-column:1/-1;width:100%;margin-top:8px}.panels{grid-template-columns:1fr 1fr;align-items:start}.panel,.concierge{border:1px solid #423749;border-radius:16px;background:linear-gradient(115deg,#19151ef7,#201827e8),var(--photo) center/cover}.card{min-height:175px;border-color:#4d4058;border-radius:12px}.concierge small{color:#ceafff}.concierge button{background:#2a2330;border-color:#675775}.concierge [data-job=listen],.concierge [data-job=send]{background:#7040c1;color:white}.bar{background:#332c3c}.bar i{background:#a875ff}#catalogo{padding:14px 0}#panel,#catalogo{scroll-margin-top:15px}
+@media(max-width:780px){.welcome-layout,.panels{display:grid;grid-template-columns:1fr}.welcome-layout .hero{height:auto;min-height:240px;padding:24px}.welcome-layout .hero h1{font-size:56px}.welcome-layout .hero p{margin:0 0 12px}.card{min-height:150px}.welcome-layout #panel{padding:22px}#flow form{gap:2px 8px}#flow select{width:100%}}
+</style>
+<script>
+const bookingDesk=document.querySelector('.welcome-layout'), lowerDesk=document.querySelector('.panels');
+lowerDesk.prepend(document.querySelector('.concierge'));
+bookingDesk.append(document.querySelector('#panel'));
+</script>
+</html>
