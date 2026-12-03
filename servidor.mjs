@@ -14,7 +14,7 @@ const apiKey=credential();
 const pages=new Map([['/','Barberia.html'],['/Hebra-de-Oro.html','Hebra-de-Oro.html'],['/Barberia.html','Barberia.html'],['/BarberMarket.html','BarberMarket.html']]);
 const html=await readFile(new URL('Hebra-de-Oro.html',import.meta.url),'utf8');
 const jewelry=JSON.parse(html.match(/<script id="catalog" type="application\/json">(.*?)<\/script>/s)[1]);
-const catalog={oro:JSON.stringify(jewelry),barberia:'Corte clásico $40.000, corte y barba $50.000, corte y tinte $60.000 COP.',mercado:'Máquina profesional $320.000, cuchillas de repuesto $25.000, tijeras de corte $78.000. Kemei KM-2296 $101.600, Wahl Designer $210.000, Kemei KM-2299 $65.000, Wahl Peanut $285.000, cuchillas Dorco $11.950, cuchilla Wahl $82.000, cepillo de masaje $5.150 COP. Precios de referencia, sin inventario confirmado.'};
+const catalog={oro:JSON.stringify(jewelry),barberia:'Las solicitudes se envían por WhatsApp al finalizar la selección de estilo, día y hora. Latino debe confirmar disponibilidad y precio. Corte clásico $40.000, corte y barba $50.000, corte y tinte $60.000 COP.',mercado:'Máquina profesional $320.000, cuchillas de repuesto $25.000, tijeras de corte $78.000. Kemei KM-2296 $101.600, Wahl Designer $210.000, Kemei KM-2299 $65.000, Wahl Peanut $285.000, cuchillas Dorco $11.950, cuchilla Wahl $82.000, cepillo de masaje $5.150 COP. Cuidado natural Spartan: aceite 15 ml $23.000, champú artesanal 125 ml $29.000 y kit de barba $115.000 COP. Precios de referencia, sin inventario confirmado.'};
 const publicPages=new Map();
 const media=new Map();
 for(const file of new Set(pages.values())){
