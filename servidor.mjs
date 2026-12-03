@@ -14,7 +14,7 @@ const apiKey=credential();
 const pages=new Map([['/','Barberia.html'],['/Hebra-de-Oro.html','Hebra-de-Oro.html'],['/Barberia.html','Barberia.html'],['/BarberMarket.html','BarberMarket.html']]);
 const html=await readFile(new URL('Hebra-de-Oro.html',import.meta.url),'utf8');
 const jewelry=JSON.parse(html.match(/<script id="catalog" type="application\/json">(.*?)<\/script>/s)[1]);
-const catalog={oro:JSON.stringify(jewelry),barberia:'Corte clásico $40.000, corte y barba $50.000, corte y tinte $60.000 COP.',mercado:'Máquina profesional $320.000, cuchillas de repuesto $25.000, tijeras de corte $78.000 COP.'};
+const catalog={oro:JSON.stringify(jewelry),barberia:'Corte clásico $40.000, corte y barba $50.000, corte y tinte $60.000 COP.',mercado:'Máquina profesional $320.000, cuchillas de repuesto $25.000, tijeras de corte $78.000. Kemei KM-2296 $101.600, Wahl Designer $210.000, Kemei KM-2299 $65.000, Wahl Peanut $285.000, cuchillas Dorco $11.950, cuchilla Wahl $82.000, cepillo de masaje $5.150 COP. Precios de referencia, sin inventario confirmado.'};
 const publicPages=new Map();
 const media=new Map();
 for(const file of new Set(pages.values())){
