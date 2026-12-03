@@ -1,0 +1,1 @@
+{"name":"granada-review","private":true,"type":"module","scripts":{"start":"node servidor.mjs"},"engines":{"node":">=22"}}
