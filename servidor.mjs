@@ -32,10 +32,14 @@ http.createServer(async(req,res)=>{
   const reply=(status,body)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8'});res.end(JSON.stringify(body))};
   try{
     const path=new URL(req.url,'http://localhost').pathname;
+    if(req.method==='GET'&&/^\/media\/[a-f0-9]{24}\.(jpg|mp3)$/.test(path)){
+      let bytes;try{bytes=await readFile(new URL('.'+path,import.meta.url))}catch{return reply(404,{})}
+      res.writeHead(200,{'Content-Type':path.endsWith('.jpg')?'image/jpeg':'audio/mpeg','Content-Length':bytes.length,'Cache-Control':'public,max-age=86400'});return res.end(bytes)
+    }
     if(req.method==='GET'&&media.has(path)){const {bytes,type}=media.get(path);res.writeHead(200,{'Content-Type':type,'Content-Length':bytes.length,'Cache-Control':'public,max-age=86400'});return res.end(bytes)}
     if(req.method==='GET'&&pages.has(path)){
       const page=publicPages.get(pages.get(path));
-      res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});return res.end(page);
+      res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','X-Robots-Tag':'noindex','Referrer-Policy':'strict-origin-when-cross-origin'});return res.end(page);
     }
     if(!['/api/ayuda','/api/voz'].includes(req.url)||req.method!=='POST')return reply(404,{});
     if(req.headers.origin!==allowedOrigin)return reply(403,{});
